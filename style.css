@@ -1,0 +1,31 @@
+section {
+  height: 200em;
+  background-image: url("/Screenshot_٢٠٢٥٠٧١٩-٠٢٢٨٢١~3.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  padding: 1em 2em;
+}
+
+.s {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+div h2 {
+  font-size: 50px;
+  margin-right: 10em;
+  margin-bottom: 2px;
+}
+
+div p {
+  font-size: 30px;
+  margin-right: 10em;
+  margin-top: 0;
+}
+div button{
+  padding: 10px 15px;
+  background-color: slateblue;
+color: white;
+border: none;
+}
